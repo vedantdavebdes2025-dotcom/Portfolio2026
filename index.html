@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vedant | Graphic Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville&family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="menu">
+      <a href="#portfolio">Feature</a>
+      <a href="#contact">contact</a>
+      <a href="#work">projects ⌄</a>
+    </div>
+    <img class="logo" src="images/logo.jpg" alt="VD">
+    <div class="menu right">
+      <a href="#overview"><b>Docs</b></a>
+      <a class="button" href="#work">EXPLORE</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>HELLO,</h1>
+    <h2><i>I’m Vedant.</i></h2>
+    <p>Graphic Designer,<br>Student, Explorer.<br>Ideas, Visuals and<br>better ways to communicate.</p>
+    <img class="hero" src="images/85bf95f0-dd98-4cd1-a064-d9760f720199-removebg-preview.png" alt="Vedant in a cream hoodie">
+  </header>
+
+  <section>
+    <h2 class="about">About Me</h2>
+    <p class="about-text">A creative mind with a passionfor design, always looking toexplore new ideas and perspective.</p>
+  </section>
+
+  <section id="portfolio">
+    <div class="row title-row">
+      <h2 class="big">PORTFOLIO</h2>
+      <a class="more" href="#work">MORE ABOUT WORK</a>
+    </div>
+    <div class="row">
+      <img class="landscape" src="images/landscape.jpg" alt="Mountain valley">
+      <div class="words">DESIGN<br>CREATE<br>EXPLORE</div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2 class="caps">MY WORK</h2>
+    <p>A collection of projects, experiments and explorations.</p>
+    <div class="cards">
+      <img src="images/work1.jpg" alt="H&amp;M catalogue design">
+      <img src="images/work2.jpg" alt="Desk organiser with LED strip">
+      <img src="images/work3.jpg" alt="Checked fabric pouch">
+    </div>
+  </section>
+
+  <section id="overview">
+    <h2 class="overview">Overview</h2>
+    <div class="row">
+      <img class="portrait" src="images/overview1.jpg" alt="Cardboard box model">
+      <div class="story">
+        <img src="images/overview2.jpg" alt="One Piece, Many Ways lookbook">
+        <p>Life is like a quilt, woven together by different threads - freedom, relationship, health, identity,dreams and time. But as a cigarette begins to burn, its smoke turns into a dark thread, slowly untangling what once was vibrant.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>GET IN TOUCH</h2>
+    <p>Lets create something together<br><a href="#">Contact.</a></p>
+  </footer>
+
+  <script>
+    // Fade each item in when it scrolls into view, one after another
+    const watcher = new IntersectionObserver(entries => {
+      entries.filter(e => e.isIntersecting).forEach((e, i) => {
+        e.target.style.transitionDelay = i * 0.2 + "s";
+        e.target.classList.add("show");
+        watcher.unobserve(e.target);
+      });
+    });
+
+    document.querySelectorAll("h1, h2, p, header img, section img, .words, .more").forEach(item => {
+      item.classList.add("fade");
+      watcher.observe(item);
+    });
+  </script>
+
+</body>
+</html>

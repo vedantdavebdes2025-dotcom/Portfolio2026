@@ -1,0 +1,58 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1408px;
+  background: #f5f1eb;
+  color: #333;
+  font: 14px/20px Arial, sans-serif;
+}
+
+a { color: #222; text-decoration: none; }
+img { display: block; }
+h1, h2, .words, .more { font-family: "Baskervville", Georgia, serif; font-weight: 400; line-height: 1.2; }
+
+/* Top menu */
+nav { display: flex; align-items: center; height: 86px; padding: 0 233px 0 250px; }
+.menu { display: flex; align-items: center; gap: 30px; width: 430px; }
+.logo { width: 56px; }
+.right { justify-content: flex-end; margin-left: auto; }
+.button { background: #1b1c20; color: #fff; padding: 12px 25px; letter-spacing: 2px; font-size: 13px; }
+
+/* Intro */
+header, section, footer { padding-left: 68px; }
+header h1, header h2, .about, footer h2 { font-family: "Sorts Mill Goudy", Georgia, serif; font-weight: 700; }
+header h1 { font-size: 39px; margin-top: 66px; }
+header h2 { font-size: 53px; margin: 14px 0; }
+.hero { width: 1121px; height: 619px; margin-top: 33px; object-fit: contain; object-position: center bottom; }
+
+/* About and portfolio */
+.about { font-size: 38px; margin-top: 4px; }
+.about-text { width: 500px; margin-top: 10px; }
+.row { display: flex; }
+.title-row { justify-content: space-between; align-items: flex-end; width: 1175px; margin-top: 15px; }
+.big { font-size: 46px; padding-left: 5px; }
+.more { font-size: 21px; }
+.landscape { width: 500px; height: 505px; margin-top: 128px; }
+.words { font-size: 40px; line-height: 88px; margin: 247px 0 0 237px; }
+
+/* My work */
+.caps { font-size: 39px; margin-top: 34px; }
+#work p { margin-top: 5px; }
+.cards { display: flex; align-items: flex-start; gap: 47px; margin: 16px 0 0 -25px; }
+.cards img { width: 358px; height: 358px; object-fit: contain; background: #e9e4dc; }
+
+/* Overview */
+.overview { font-size: 37px; margin: 78px 0 14px; }
+.portrait { width: 634px; height: 585px; object-fit: contain; align-self: flex-start; }
+.story { margin-left: 43px; width: 663px; }
+.story img { width: 620px; height: auto; }
+.story p { margin-top: 10px; }
+
+/* Contact */
+footer { padding: 70px 0 30px 59px; }
+footer h2 { font-size: 41px; margin-bottom: 8px; }
+footer a { color: #00e; text-decoration: underline; }
+
+/* Fade in on scroll */
+.fade { opacity: 0; transition: opacity 1s ease; }
+.fade.show { opacity: 1; }
